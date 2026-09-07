@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"G:/Dev/C++/CEDA/build/cmake_install.cmake",
+		"G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/cmake_install.cmake",
+		"G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/cmake_install.cmake",
+		"G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/cmake_install.cmake",
+		"G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/cmake_install.cmake",
+		"G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/zycore/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

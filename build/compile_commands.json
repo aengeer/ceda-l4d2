@@ -1,0 +1,704 @@
+[
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DCEDA_EXPORTS -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MDd -Wno-unused-command-line-argument /wd4201 -DASMTK_STATIC -DASMJIT_STATIC /FoCMakeFiles\\CEDA.dir\\src\\core\\interfaces.cpp.obj /FdCMakeFiles\\CEDA.dir\\ -c -- G:\\Dev\\C++\\CEDA\\src\\core\\interfaces.cpp",
+  "file": "G:/Dev/C++/CEDA/src/core/interfaces.cpp",
+  "output": "G:/Dev/C++/CEDA/build/CMakeFiles/CEDA.dir/src/core/interfaces.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DCEDA_EXPORTS -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MDd -Wno-unused-command-line-argument /wd4201 -DASMTK_STATIC -DASMJIT_STATIC /FoCMakeFiles\\CEDA.dir\\src\\hooks\\hooks.cpp.obj /FdCMakeFiles\\CEDA.dir\\ -c -- G:\\Dev\\C++\\CEDA\\src\\hooks\\hooks.cpp",
+  "file": "G:/Dev/C++/CEDA/src/hooks/hooks.cpp",
+  "output": "G:/Dev/C++/CEDA/build/CMakeFiles/CEDA.dir/src/hooks/hooks.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DCEDA_EXPORTS -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MDd -Wno-unused-command-line-argument /wd4201 -DASMTK_STATIC -DASMJIT_STATIC /FoCMakeFiles\\CEDA.dir\\src\\main.cpp.obj /FdCMakeFiles\\CEDA.dir\\ -c -- G:\\Dev\\C++\\CEDA\\src\\main.cpp",
+  "file": "G:/Dev/C++/CEDA/src/main.cpp",
+  "output": "G:/Dev/C++/CEDA/build/CMakeFiles/CEDA.dir/src/main.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\MemProtector.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\MemProtector.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/MemProtector.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/MemProtector.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\MemAccessor.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\MemAccessor.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/MemAccessor.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/MemAccessor.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\TestEffectTracker.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\TestEffectTracker.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/TestEffectTracker.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/TestEffectTracker.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\StackCanary.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\StackCanary.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/StackCanary.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/StackCanary.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\FBAllocator.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\FBAllocator.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/FBAllocator.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/FBAllocator.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\RangeAllocator.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\RangeAllocator.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/RangeAllocator.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/RangeAllocator.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\ErrorLog.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\ErrorLog.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/ErrorLog.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/ErrorLog.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\UID.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\UID.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/UID.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/UID.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\Misc.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\Misc.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/Misc.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/Misc.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\PolyHookOs.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\PolyHookOs.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/PolyHookOs.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/PolyHookOs.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\ZydisDisassembler.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\ZydisDisassembler.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/ZydisDisassembler.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/ZydisDisassembler.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\ADetour.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\ADetour.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/ADetour.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/ADetour.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\x64Detour.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\x64Detour.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/x64Detour.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/x64Detour.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\x86Detour.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\x86Detour.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/x86Detour.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/x86Detour.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\ILCallback.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\ILCallback.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/ILCallback.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/ILCallback.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\AVehHook.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\AVehHook.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/AVehHook.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/AVehHook.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\BreakPointHook.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\BreakPointHook.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/BreakPointHook.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/BreakPointHook.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\HWBreakPointHook.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\HWBreakPointHook.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/HWBreakPointHook.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/HWBreakPointHook.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\EatHook.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\EatHook.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/EatHook.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/EatHook.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\IatHook.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\IatHook.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/IatHook.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/IatHook.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\VTableSwapHook.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\VTableSwapHook.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/VTableSwapHook.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/VTableSwapHook.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd /W4 /Z7 /wd4201 -DASMJIT_STATIC -DASMTK_STATIC /Fo_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\sources\\VFuncSwapHook.cpp.obj /Fd_deps\\polyhook_2-build\\CMakeFiles\\PolyHook_2.dir\\PolyHook_2.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\sources\\VFuncSwapHook.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/sources/VFuncSwapHook.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/CMakeFiles/PolyHook_2.dir/sources/VFuncSwapHook.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\archtraits.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\archtraits.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/archtraits.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/archtraits.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\assembler.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\assembler.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/assembler.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/assembler.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\builder.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\builder.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/builder.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/builder.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\codeholder.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\codeholder.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/codeholder.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/codeholder.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\codewriter.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\codewriter.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/codewriter.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/codewriter.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\compiler.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\compiler.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/compiler.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/compiler.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\constpool.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\constpool.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/constpool.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/constpool.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\cpuinfo.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\cpuinfo.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/cpuinfo.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/cpuinfo.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\emithelper.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\emithelper.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/emithelper.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/emithelper.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\emitter.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\emitter.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/emitter.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/emitter.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\emitterutils.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\emitterutils.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/emitterutils.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/emitterutils.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\environment.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\environment.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/environment.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/environment.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\errorhandler.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\errorhandler.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/errorhandler.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/errorhandler.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\formatter.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\formatter.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/formatter.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/formatter.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\func.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\func.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/func.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/func.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\funcargscontext.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\funcargscontext.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/funcargscontext.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/funcargscontext.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\globals.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\globals.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/globals.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/globals.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\inst.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\inst.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/inst.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/inst.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\instdb.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\instdb.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/instdb.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/instdb.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\jitallocator.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\jitallocator.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/jitallocator.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/jitallocator.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\jitruntime.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\jitruntime.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/jitruntime.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/jitruntime.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\logger.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\logger.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/logger.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/logger.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\operand.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\operand.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/operand.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/operand.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\osutils.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\osutils.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/osutils.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/osutils.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\ralocal.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\ralocal.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/ralocal.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/ralocal.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\rapass.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\rapass.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/rapass.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/rapass.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\rastack.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\rastack.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/rastack.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/rastack.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\string.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\string.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/string.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/string.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\support.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\support.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/support.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/support.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\target.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\target.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/target.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/target.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\type.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\type.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/type.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/type.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\virtmem.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\virtmem.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/virtmem.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/virtmem.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\zone.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\zone.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/zone.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/zone.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\zonehash.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\zonehash.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/zonehash.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/zonehash.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\zonelist.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\zonelist.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/zonelist.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/zonelist.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\zonestack.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\zonestack.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/zonestack.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/zonestack.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\zonetree.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\zonetree.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/zonetree.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/zonetree.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\core\\zonevector.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\core\\zonevector.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/core/zonevector.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/core/zonevector.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\armformatter.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\armformatter.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/armformatter.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/armformatter.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64assembler.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64assembler.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64assembler.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64assembler.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64builder.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64builder.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64builder.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64builder.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64compiler.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64compiler.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64compiler.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64compiler.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64emithelper.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64emithelper.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64emithelper.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64emithelper.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64formatter.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64formatter.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64formatter.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64formatter.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64func.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64func.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64func.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64func.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64instapi.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64instapi.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64instapi.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64instapi.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64instdb.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64instdb.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64instdb.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64instdb.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64operand.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64operand.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64operand.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64operand.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\arm\\a64rapass.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\arm\\a64rapass.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/arm/a64rapass.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/arm/a64rapass.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86assembler.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86assembler.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86assembler.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86assembler.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86builder.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86builder.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86builder.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86builder.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86compiler.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86compiler.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86compiler.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86compiler.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86emithelper.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86emithelper.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86emithelper.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86emithelper.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86formatter.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86formatter.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86formatter.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86formatter.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86func.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86func.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86func.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86func.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86instdb.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86instdb.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86instdb.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86instdb.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86instapi.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86instapi.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86instapi.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86instapi.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86operand.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86operand.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86operand.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86operand.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -MP -GF -Zc:__cplusplus -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\__\\asmjit\\src\\asmjit\\x86\\x86rapass.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmjit.dir\\asmjit.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src\\asmjit\\x86\\x86rapass.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmjit/src/asmjit/x86/x86rapass.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmjit.dir/__/asmjit/src/asmjit/x86/x86rapass.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -DASMTK_STATIC -MP -GR- -GF -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmtk.dir\\src\\asmtk\\asmparser.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmtk.dir\\asmtk.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src\\asmtk\\asmparser.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmtk/src/asmtk/asmparser.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmtk.dir/src/asmtk/asmparser.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -TP -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmjit\\src /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++20 -MTd -DASMTK_STATIC -MP -GR- -GF -Zc:inline -Zc:strictStrings -Zc:threadSafeInit- -W4 -DASMJIT_STATIC -GS /Fo_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmtk.dir\\src\\asmtk\\asmtokenizer.cpp.obj /Fd_deps\\polyhook_2-build\\asmtk\\CMakeFiles\\asmtk.dir\\asmtk.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\asmtk\\src\\asmtk\\asmtokenizer.cpp",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/asmtk/src/asmtk/asmtokenizer.cpp",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/asmtk/CMakeFiles/asmtk.dir/src/asmtk/asmtokenizer.cpp.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\API\\Memory.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\API\\Memory.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/API/Memory.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/API/Memory.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\API\\Process.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\API\\Process.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/API/Process.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/API/Process.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\API\\Synchronization.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\API\\Synchronization.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/API/Synchronization.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/API/Synchronization.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\API\\Terminal.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\API\\Terminal.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/API/Terminal.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/API/Terminal.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\API\\Thread.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\API\\Thread.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/API/Thread.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/API/Thread.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\Allocator.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\Allocator.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/Allocator.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/Allocator.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\ArgParse.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\ArgParse.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/ArgParse.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/ArgParse.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\Bitset.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\Bitset.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/Bitset.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/Bitset.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\Format.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\Format.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/Format.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/Format.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\List.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\List.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/List.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/List.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\String.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\String.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/String.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/String.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\Vector.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\Vector.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/Vector.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/Vector.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\src\\Zycore.c.obj /Fd_deps\\polyhook_2-build\\zydis\\dependencies\\zycore\\CMakeFiles\\Zycore.dir\\Zycore.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\src\\Zycore.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/dependencies/zycore/src/Zycore.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/dependencies/zycore/CMakeFiles/Zycore.dir/src/Zycore.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\MetaInfo.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\MetaInfo.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/MetaInfo.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/MetaInfo.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\Mnemonic.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\Mnemonic.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/Mnemonic.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/Mnemonic.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\Register.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\Register.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/Register.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/Register.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\Segment.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\Segment.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/Segment.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/Segment.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\SharedData.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\SharedData.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/SharedData.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/SharedData.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\String.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\String.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/String.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/String.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\Utils.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\Utils.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/Utils.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/Utils.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\Zydis.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\Zydis.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/Zydis.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/Zydis.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\Decoder.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\Decoder.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/Decoder.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/Decoder.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\DecoderData.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\DecoderData.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/DecoderData.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/DecoderData.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\Encoder.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\Encoder.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/Encoder.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/Encoder.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\EncoderData.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\EncoderData.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/EncoderData.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/EncoderData.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\Disassembler.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\Disassembler.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/Disassembler.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/Disassembler.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\Formatter.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\Formatter.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/Formatter.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/Formatter.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\FormatterBuffer.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\FormatterBuffer.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/FormatterBuffer.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/FormatterBuffer.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\FormatterATT.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\FormatterATT.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/FormatterATT.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/FormatterATT.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\FormatterBase.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\FormatterBase.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/FormatterBase.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/FormatterBase.c.obj"
+},
+{
+  "directory": "G:/Dev/C++/CEDA/build",
+  "command": "\"C:\\Program Files\\LLVM\\bin\\clang-cl.exe\"  /nologo -DZYCORE_STATIC_BUILD -DZYDIS_STATIC_BUILD -D_CRT_SECURE_NO_WARNINGS -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\dependencies\\zycore\\include -IG:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-build\\zydis\\dependencies\\zycore /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /wd4201 /Fo_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\src\\FormatterIntel.c.obj /Fd_deps\\polyhook_2-build\\zydis\\CMakeFiles\\Zydis.dir\\Zydis.pdb -c -- G:\\Dev\\C++\\CEDA\\build\\_deps\\polyhook_2-src\\zydis\\src\\FormatterIntel.c",
+  "file": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-src/zydis/src/FormatterIntel.c",
+  "output": "G:/Dev/C++/CEDA/build/_deps/polyhook_2-build/zydis/CMakeFiles/Zydis.dir/src/FormatterIntel.c.obj"
+}
+]
