@@ -1,5 +1,8 @@
 #pragma once
 #include "../context.hpp"
+#include "Offsets.hpp"
+#include "sdk.hpp"
+#include <cstdint>
 
 class IHandleEntity {
 public:
@@ -34,4 +37,6 @@ public:
   virtual ~IClientEntity() {}
 };
 
-class CBaseEntity : IClientEntity {};
+class CBaseEntity : IClientEntity {
+public:
+};
