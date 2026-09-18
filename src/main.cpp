@@ -6,7 +6,7 @@
 DWORD WINAPI cheat_thread(LPVOID lpReserved) {
   AllocConsole();
   freopen_s((FILE **)stdout, "CONOUT$", "w", stdout);
-  printf("CHEAT LOADED SUCCESSFULY\n");
+  printf("CHEAT LOADED\n");
   try {
 
     while (!GetAsyncKeyState(VK_DELETE)) {
