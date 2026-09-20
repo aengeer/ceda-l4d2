@@ -2,8 +2,6 @@
 #include "../context.hpp"
 #include "Offsets.hpp"
 #include "sdk.hpp"
-#include <atomic>
-#include <cstdint>
 
 class IHandleEntity {
 public:
@@ -40,31 +38,31 @@ public:
 
 class CBaseEntity : IClientEntity {
 public:
-  inline const uint32_t m_iHealth() {
+  inline uint32_t m_iHealth() {
     return *(uint32_t *)(reinterpret_cast<std::uintptr_t>(this) +
                          Offsets::m_iHealth);
   }
-  inline const uint32_t m_iTeamNum() {
+  inline uint32_t m_iTeamNum() {
     return *(uint32_t *)(reinterpret_cast<std::uintptr_t>(this) +
                          Offsets::m_iTeamNum);
   }
-  inline const bool m_bLifeState() {
+  inline bool m_bLifeState() {
     return *(bool *)(reinterpret_cast<std::uintptr_t>(this) +
                      Offsets::m_bLifeState);
   }
-  inline const bool m_bDormant() {
+  inline bool m_bDormant() {
     return *(bool *)(reinterpret_cast<std::uintptr_t>(this) +
                      Offsets::m_bDormant);
   }
-  inline const bool m_bGhost() {
+  inline bool m_bGhost() {
     return *(bool *)(reinterpret_cast<std::uintptr_t>(this) +
                      Offsets::m_bGhost);
   }
-  inline const Vector m_vecOrigin() {
+  inline Vector m_vecOrigin() {
     return *(Vector *)(reinterpret_cast<std::uintptr_t>(this) +
                        Offsets::m_vecOrigin);
   }
-  inline const Matrix3x4 m_dwBoneMatrix() {
+  inline Matrix3x4 m_dwBoneMatrix() {
     return *(Matrix3x4 *)(reinterpret_cast<std::uintptr_t>(this) +
                           Offsets::m_dwBoneMatrix);
   }
