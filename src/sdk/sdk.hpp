@@ -1,16 +1,6 @@
 #pragma once
 
 #include <cstddef>
-template <typename T, typename... Args>
-
-inline T CallVFunc(void *thisPtr, size_t index, Args... args) noexcept {
-  void **vtable = *reinterpret_cast<void ***>(thisPtr);
-
-  using Fn = T (*)(void *, Args...);
-  Fn targetFunc = reinterpret_cast<Fn>(vtable[index]);
-
-  return targetFunc(thisPtr, args...);
-}
 
 class IEngineClient {
 public:
