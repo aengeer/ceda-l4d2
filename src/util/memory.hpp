@@ -3,7 +3,7 @@
 #include <cstddef>
 #include <cstdint>
 
-namespace memcall {
+namespace memoryhandle {
 void Setup() noexcept;
 
 template <typename T, typename... Args>
@@ -35,4 +35,4 @@ uint8_t *PatternScan(const char *moduleName, const char *pattern) noexcept {
   uint8_t *glowManager = nullptr;
 }
 
-} // namespace memcall
+} // namespace memoryhandle

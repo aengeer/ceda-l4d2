@@ -1,0 +1,6 @@
+BasedOnStyle: Google
+ColumnLimit: 120
+AlignAfterOpenBracket: Align
+BinPackParameters: true
+AllowAllParametersOfDeclarationOnNextLine: false
+ContinuationIndentWidth: 4
