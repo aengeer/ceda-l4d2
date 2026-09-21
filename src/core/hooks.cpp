@@ -3,7 +3,6 @@
 #include "../sdk/sdk.hpp"
 #include <memory>
 
-
 typedef void (*GetScreenSizeFn)(void *, int &, int &);
 GetScreenSizeFn oGetScreenSize = nullptr;
 
