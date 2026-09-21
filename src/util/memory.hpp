@@ -18,7 +18,7 @@ inline T CallVFunc(void *thisPtr, size_t index, Args... args) noexcept {
 }
 
 constexpr void *Get(void *thisPtr, size_t index) noexcept {
-  return (*static_cast<void ***>(thisPtr)[index]);
+  return (*static_cast<void ***>(thisPtr))[index];
 }
 
 inline uintptr_t RelativeToAbsolute(uintptr_t relAddr) noexcept {
