@@ -1,20 +1,20 @@
 #pragma once
 
 namespace hooks {
-void Setup() noexcept;
+void Setup();
 
-void Unhook() noexcept;
+void Unhook();
 
-using AllocKeysValuesMemoryFn = void*(__thiscall*)(void*, const int) noexcept;
-using PaintTraverseFn = void*(__thiscall*)(IVPanel * panel) noexcept;
-using CreateMoveFn = bool(__thiscall*)(IClientModeShared*, float, CUserCmd*) noexcept;
+using AllocKeysValuesMemoryFn = void*(__thiscall*)(void*, const int);
+using PaintTraverseFn = void*(__thiscall*)(IVPanel * panel);
+using CreateMoveFn = bool(__thiscall*)(IClientModeShared*, float, CUserCmd*);
 
 AllocKeysValuesMemoryFn AllocKeysValuesMemoryOriginal = nullptr;
 CreateMoveFn CreateMoveOriginal = nullptr;
 PaintTraverseFn PaintTraverseOriginal = nullptr;
 
-void* __stdcall AllocKeysValuesMemory(const int size) noexcept;
-void* __stdcall PaintTraverse(IVPanel* panel) noexcept;
-bool __stdcall CreateMove(float frameTime, CUserCmd* cUserCmd) noexcept;
+void* __stdcall AllocKeysValuesMemory(const int size);
+void* __stdcall PaintTraverse(IVPanel* panel);
+bool __stdcall CreateMove(float frameTime, CUserCmd* cUserCmd);
 
 }  // namespace hooks

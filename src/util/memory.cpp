@@ -2,7 +2,7 @@
 
 #include "../context.hpp"
 
-void memoryhandle::Setup() noexcept {
+void memoryhandle::Setup() {
   // return addresses
   uint8_t* allocKeyValuesEngine = PatternScan("engine.dll", "? ? ? ? ? ? ? ?");
   uint8_t* allocKeyValuesClient = PatternScan("engine.dll", "? ? ? ? ? ? ? ?");
@@ -14,8 +14,8 @@ void memoryhandle::Setup() noexcept {
   // interfaces
   uint8_t* glowManager = PatternScan("engine.dll", "? ? ? ? ? ? ? ?");
 }
-uint8_t* memoryhandle::PatternScan(const char* moduleName, const char* pattern) noexcept {
-  static auto PatternToByte = [](const char* pattern) noexcept -> const std::vector<int> {
+uint8_t* memoryhandle::PatternScan(const char* moduleName, const char* pattern) {
+  static auto PatternToByte = [](const char* pattern) -> const std::vector<int> {
     std::vector<int> bytes = {};
     char* start = const_cast<char*>(pattern);
     const char* end = start + strlen(const_cast<char*>(pattern));
