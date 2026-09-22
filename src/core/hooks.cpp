@@ -1,20 +1,21 @@
 
-#include "../../build/_deps/polyhook_2-src/polyhook2/Virtuals/VFuncSwapHook.hpp"
-#include "../sdk/sdk.hpp"
 #include <memory>
 
-typedef void (*GetScreenSizeFn)(void *, int &, int &);
-GetScreenSizeFn oGetScreenSize = nullptr;
+#include "../../build/_deps/polyhook_2-src/polyhook2/Virtuals/VFuncSwapHook.hpp"
+#include "../sdk/sdk.hpp"
 
-void hkGetScreenSize(void *thisPtr, int &width, int &height) {
-  oGetScreenSize(thisPtr, width, height);
+// typedef void (*GetScreenSizeFn)(void *, int &, int &);
+// GetScreenSizeFn oGetScreenSize = nullptr;
 
-  width = 1920;
-  height = 1080;
-}
+// void hkGetScreenSize(void *thisPtr, int &width, int &height) {
+//   oGetScreenSize(thisPtr, width, height);
 
-std::unique_ptr<PLH::VFuncSwapHook> g_EngineHook = nullptr;
-uint64_t g_EngineTrampoline = 0;
+//   width = 1920;
+//   height = 1080;
+// }
+
+// std::unique_ptr<PLH::VFuncSwapHook> g_EngineHook = nullptr;
+// uint64_t g_EngineTrampoline = 0;
 
 // void InitializeEngineHook() {
 //   if (!Interfaces::Engine)
