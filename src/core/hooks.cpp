@@ -1,7 +1,7 @@
-
 #include <memory>
 
 #include "../../build/_deps/polyhook_2-src/polyhook2/Virtuals/VFuncSwapHook.hpp"
+#include "../context.hpp"
 #include "../sdk/sdk.hpp"
 
 // typedef void (*GetScreenSizeFn)(void *, int &, int &);
