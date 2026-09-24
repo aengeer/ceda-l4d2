@@ -1,6 +1,21 @@
-BasedOnStyle: Google
-ColumnLimit: 120
-AlignAfterOpenBracket: Align
-BinPackParameters: true
-AllowAllParametersOfDeclarationOnNextLine: false
-ContinuationIndentWidth: 4
+BasedOnStyle: Chromium
+UseTab: Never
+IndentWidth: 4
+TabWidth: 4
+ColumnLimit: 0
+NamespaceIndentation: All
+FixNamespaceComments: false
+IndentCaseLabels: true
+AccessModifierOffset: -4
+BreakBeforeBraces: Attach
+AlignArrayOfStructures: Left
+
+SortIncludes: false
+# IncludeBlocks: Regroup
+# IncludeCategories:
+#   - Regex: "^<stdafx>$"
+#     Priority: 1
+#   - Regex: "^<.*>$"
+#     Priority: 2
+#   - Regex: "^".*"$"
+#     Priority: 2

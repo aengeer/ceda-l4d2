@@ -14,4 +14,4 @@ constexpr std::uintptr_t m_hActiveWeapon = 0xFF;
 constexpr std::uintptr_t m_weaponID = 0xFF;
 constexpr std::uintptr_t m_hOwnerEntity = 0xFF;
 
-} // namespace Offsets
+}  // namespace Offsets
