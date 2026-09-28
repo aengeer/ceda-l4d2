@@ -2,25 +2,25 @@
 
 #include "../context.hpp"
 
-void memoryhandle::Setup() {
+void mem::setup() {
     // return addresses
-    uint8_t *allocKeyValuesEngine = PatternScan("engine.dll", "? ? ? ? ? ? ? ?");
-    uint8_t *allocKeyValuesClient = PatternScan("engine.dll", "? ? ? ? ? ? ? ?");
-    uint8_t *insertIntoTree = PatternScan("engine.dll", "? ? ? ? ? ? ? ?");
+    uint8_t* allocKeyValuesEngine = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
+    uint8_t* allocKeyValuesClient = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
+    uint8_t* insertIntoTree = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
 
     // functions
-    uint8_t *keyValuesFromString = PatternScan("engine.dll", "? ? ? ? ? ? ? ?");
+    uint8_t* keyValuesFromString = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
 
     // interfaces
-    uint8_t *glowManager = PatternScan("engine.dll", "? ? ? ? ? ? ? ?");
+    uint8_t* glowManager = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
 }
-uint8_t *memoryhandle::PatternScan(const char *moduleName, const char *pattern) {
-    static auto PatternToByte = [](const char *pattern) -> const std::vector<int> {
+uint8_t* mem::patternScan(const char* moduleName, const char* pattern) {
+    static auto PatternToByte = [](const char* pattern) -> const std::vector<int> {
         std::vector<int> bytes = {};
-        char *start = const_cast<char *>(pattern);
-        const char *end = start + strlen(const_cast<char *>(pattern));
+        char* start = const_cast<char*>(pattern);
+        const char* end = start + strlen(const_cast<char*>(pattern));
 
-        for (char *current = start; current < end; ++current) {
+        for (char* current = start; current < end; ++current) {
             if (*current == '?') {
                 ++current;
                 if (*current == '?')
@@ -41,14 +41,14 @@ uint8_t *memoryhandle::PatternScan(const char *moduleName, const char *pattern) 
 
     const PIMAGE_DOS_HEADER dosHeader = reinterpret_cast<PIMAGE_DOS_HEADER>(handle);
     const PIMAGE_NT_HEADERS ntHeaders =
-        reinterpret_cast<PIMAGE_NT_HEADERS>(reinterpret_cast<uint8_t *>(handle) + dosHeader->e_lfanew);
+        reinterpret_cast<PIMAGE_NT_HEADERS>(reinterpret_cast<uint8_t*>(handle) + dosHeader->e_lfanew);
 
     const uintptr_t size = ntHeaders->OptionalHeader.SizeOfImage;
     const std::vector<int> bytes = PatternToByte(pattern);
-    uint8_t *scanBytes = reinterpret_cast<uint8_t *>(handle);
+    uint8_t* scanBytes = reinterpret_cast<uint8_t*>(handle);
 
     const size_t _size = bytes.size();
-    const int *_data = bytes.data();
+    const int* _data = bytes.data();
 
     for (size_t iter = 0; iter < size - _size; ++iter) {
         bool found = true;

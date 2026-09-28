@@ -1,7 +1,7 @@
 #pragma once
 #include "../context.hpp"
 
-namespace Netvars {
+namespace netvar {
 
     constexpr std::uintptr_t m_iHealth = 0xFF;
     constexpr std::uintptr_t m_iTeamNum = 0xFF;
@@ -14,4 +14,4 @@ namespace Netvars {
     constexpr std::uintptr_t m_weaponID = 0xFF;
     constexpr std::uintptr_t m_hOwnerEntity = 0xFF;
 
-}  // namespace Offsets
+}  // namespace netvar

@@ -2,9 +2,9 @@
 #include "../context.hpp"
 
 namespace hooks {
-    void Setup();
+    void setup();
 
-    void Unhook();
+    void unhook();
 
     using AllocKeysValuesMemoryFn = void*(__thiscall*)(void*, const int);
     using PaintTraverseFn = void*(__thiscall*)(IVPanel * panel);
