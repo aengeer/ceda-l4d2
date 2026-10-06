@@ -25,14 +25,14 @@ namespace mem {
 
     uint8_t* patternScan(const char* moduleName, const char* pattern);
     // return addresses
-    // uint8_t* allocKeyValuesEngine = nullptr;
-    // uint8_t* allocKeyValuesClient = nullptr;
-    // uint8_t* insertIntoTree = nullptr;
+    uint8_t* allocKeyValuesEngine = nullptr;
+    uint8_t* allocKeyValuesClient = nullptr;
+    uint8_t* insertIntoTree = nullptr;
 
     // functions
-    // uint8_t* keyValuesFromString = nullptr;
+    uint8_t* keyValuesFromString = nullptr;
 
     // interfaces
-    // uint8_t* glowManager = nullptr;
+    uint8_t* glowManager = nullptr;
 
-}  // namespace memoryhandle
+}  // namespace mem

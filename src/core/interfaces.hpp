@@ -3,4 +3,6 @@
 
 namespace interfaces {
     void setup();
+
+    template <typename Interface>
 }
