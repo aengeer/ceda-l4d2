@@ -9,10 +9,10 @@ namespace mem {
     inline T callVFunc(void* thisPtr, size_t index, Args... args) {
         void** vtable = *reinterpret_cast<void***>(thisPtr);
 
-        using Fn = T (*)(void*, Args...);
-        Fn targetFunc = reinterpret_cast<Fn>(vtable[index]);
+        using Function = T (*)(void*, Args...);
+        Function function = reinterpret_cast<Function>(vtable[index]);
 
-        return targetFunc(thisPtr, args...);
+        return function(thisPtr, args...);
     }
 
     constexpr void* get(void* thisPtr, size_t index) {
