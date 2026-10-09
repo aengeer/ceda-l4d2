@@ -1,11 +1,28 @@
 #pragma once
+
 #include "../context.hpp"
+
+#include "../sdk/interfaces/ibaseclientdll.hpp"
+#include "../sdk/interfaces/icliententitylist.hpp"
+#include "../sdk/interfaces/iclientmodeshared.hpp"
+#include "../sdk/interfaces/ienginetrace.hpp"
+#include "../sdk/interfaces/ienginevgui.hpp"
+#include "../sdk/interfaces/ibaseclientdll.hpp"
+#include "../sdk/interfaces/iglobalvars.hpp"
+#include "../sdk/interfaces/iglowmanager.hpp"
+#include "../sdk/interfaces/imaterialsystem.hpp"
+#include "../sdk/interfaces/istudiorender.hpp"
+#include "../sdk/interfaces/isurface.hpp"
+#include "../sdk/interfaces/ivdebugoverlay.hpp"
+#include "../sdk/interfaces/ivengineclient.hpp"
+#include "../sdk/interfaces/ivmodelinfo.hpp"
+#include "../sdk/interfaces/ivpanel.hpp"
 
 namespace interfaces {
     void setup();
 
     template <typename Interface>
-    Interface* Capture(const char* moduleName, const char* interfaceName) noexcept;
+    Interface* Capture(const char* moduleName, const char* interfaceName);
 
     inline IBaseClientDLL* client = nullptr;
     inline IClientEntityList* entityList = nullptr;

@@ -1,5 +1,5 @@
 #pragma once
 
-class IEngineVgui {
+class IEngineVGui {
 public:
 };
