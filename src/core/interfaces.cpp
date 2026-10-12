@@ -22,5 +22,5 @@ Interface* interfaces::Capture(const char* moduleName, const char* interfaceName
 
     Function CreateInterface = reinterpret_cast<Function>(functionAddress);
 
-    return GetInterface(interfaceName, nullptr);
+    return CreateInterface(interfaceName, nullptr);
 }

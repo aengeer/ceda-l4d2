@@ -1,5 +1,6 @@
 #pragma once
 
 #include "../hooks.hpp"
-
-void __thiscall hooks::CreateMove()
+#include "../interfaces.hpp"
+void* __thiscall hooks::CreateMove(CUserCmd* pCmd) {
+}
