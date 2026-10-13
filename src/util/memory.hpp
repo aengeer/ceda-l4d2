@@ -9,7 +9,7 @@ namespace mem {
     inline T callVFunc(void* thisPtr, size_t index, Args... args) {
         void** vtable = *reinterpret_cast<void***>(thisPtr);
 
-        using Function = T (*)(void*, Args...);
+        using Function = T(__thiscall*)(void*, decltype(args)...);
         Function function = reinterpret_cast<Function>(vtable[index]);
 
         return function(thisPtr, args...);
