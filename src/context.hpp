@@ -15,4 +15,6 @@
 #include <minwinbase.h>
 #include <minwindef.h>
 #include <processthreadsapi.h>
+#include <minwindef.h>
+#include <string_view>
 // clang-format on
