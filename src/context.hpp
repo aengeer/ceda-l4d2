@@ -1,5 +1,6 @@
 #pragma once
-// clang-format off
+
+#include <unordered_map>
 #include <windows.h>
 #include <iostream>
 #include <memory>
@@ -17,4 +18,3 @@
 #include <processthreadsapi.h>
 #include <minwindef.h>
 #include <string_view>
-// clang-format on

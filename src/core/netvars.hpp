@@ -1,6 +1,8 @@
 #pragma once
 
-#include <unordered_map>
+#include "../context.hpp"
+
+extern class CClientClass;
 extern class CRecvTable;
 
 #define NETVAR(name, var, ...)                                                            \
@@ -13,7 +15,7 @@ namespace netvar {
 
     void setup();
 
-    void dump();
+    void dump(CClientClass* client, CRecvTable* table, ...);
 
     std::unordered_map<int, int> data = {};
 }
