@@ -5,8 +5,8 @@ class CKeyValues {
 public:
     // https://gitlab.com/KittenPopo/csgo-2018-source/-/blob/main/tier1/keyvalues.cpp#L3652
     static CKeyValues* FromString(const char* name, const char* value) {
-        static std::uintptr_t functionAddress =
-            mem::relativeToAbsolute(reinterpret_cast<std::uintptr_t>(mem::keyValuesFromString));
+        static uintptr_t functionAddress =
+            mem::relativeToAbsolute(reinterpret_cast<uintptr_t>(mem::keyValuesFromString));
 
         CKeyValues* kv;
 
