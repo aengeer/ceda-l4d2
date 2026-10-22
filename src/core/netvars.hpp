@@ -1,21 +1,21 @@
 #pragma once
 
 #include "../context.hpp"
+#include "../util/hash.hpp"
 
-extern class CClientClass;
-extern class CRecvTable;
+class CRecvTable;
 
-#define NETVAR(name, var, ...)                                                            \
-    inline std::add_lvalue_reference_t<__VA_ARGS__> name() {                              \
-        static const uint32_t offset = netvars::data[hash::CompileTime(var)];             \
-        return *reinterpret_cast<std::add_pointer_t<__VA_ARGS>>(uint32_t(this) + offset); \
+#define NETVAR(name, var, ...)                                                               \
+    inline std::add_lvalue_reference_t<__VA_ARGS__> name() {                                 \
+        static const uintptr_t offset = netvars::data[hash::compileTime(var)];               \
+        return *reinterpret_cast<std::add_pointer_t<__VA_ARGS__>>(uintptr_t(this) + offset); \
     }
 
-namespace netvar {
+namespace netvars {
 
     void setup();
 
-    void dump(CClientClass* client, CRecvTable* table, ...);
+    void dump(const std::string_view base, CRecvTable* table, const uint32_t offset = 0);
 
-    std::unordered_map<int, int> data = {};
+    inline std::unordered_map<uint32_t, uint32_t> data = {};
 }
