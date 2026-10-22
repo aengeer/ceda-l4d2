@@ -18,3 +18,5 @@
 #include <processthreadsapi.h>
 #include <minwindef.h>
 #include <string_view>
+#include <cctype>
+#include <format>

@@ -1,5 +1,6 @@
 #pragma once
 #include "../context.hpp"
+#include "interfaces.hpp"
 
 namespace hooks {
     void setup();
