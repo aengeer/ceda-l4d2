@@ -1,5 +1,5 @@
 #pragma once
-
+#include "../core/netvars.hpp"
 #include "../core/interfaces.hpp"
 #include "../util/memory.hpp"
 
@@ -58,6 +58,8 @@ public:
         WEAPONTYPE_TABLET = 15,
         WEAPONTYPE_MELEE = 16
     };
+
+    NETVAR(m_bSpotted, "CBaseEntity->m_bSpotted", bool)
 };
 
 // all written indices here is 0xcafeed cause I dont know them lol :smiling_imp:
