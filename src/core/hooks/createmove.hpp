@@ -2,5 +2,6 @@
 
 #include "../hooks.hpp"
 #include "../interfaces.hpp"
-void* __thiscall hooks::CreateMove(CUserCmd* pCmd) {
+
+bool __stdcall hooks::createMove(float frameTime, CUserCmd* cmd) {
 }
