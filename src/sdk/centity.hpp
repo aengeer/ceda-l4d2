@@ -1,9 +1,71 @@
 #pragma once
 #include "../core/netvars.hpp"
-#include "../core/interfaces.hpp"
 #include "../util/memory.hpp"
+#include "cclientclass.hpp"
 
-class CEntity {
+class IClientRenderable;
+class IClientNetworkable;
+class CEntity;
+
+class CModel {
+public:
+};
+// all written indices here is 0xcafeed cause I dont know them lol :smiling_imp:
+
+class IClientUnknown {
+public:
+    constexpr IClientRenderable* GetClientRenderable() {
+        return mem::callVFunc<IClientRenderable*>(this, 5);
+    }
+
+    constexpr IClientNetworkable* GetClientNetworkable() {
+        return mem::callVFunc<IClientNetworkable*>(this, 6);
+    }
+
+    constexpr CEntity* GetBaseEntity() {
+        return mem::callVFunc<CEntity*>(this, 7);
+    }
+};
+
+class IClientRenderable {
+public:
+    constexpr IClientUnknown* GetIClientUnknown() {
+        return mem::callVFunc<IClientUnknown*>(this, 0);
+    }
+
+    constexpr CModel* GetModel() {
+        return mem::callVFunc<CModel*>(this, 8);
+    }
+
+    constexpr bool SetupBones(void* out, int maxBones, int boneMask, float currentTime) {
+        return mem::callVFunc<bool>(this, 13, out, maxBones, boneMask, currentTime);
+    }
+};
+
+class IClientNetworkable {
+public:
+    constexpr IClientUnknown* GetIClientUnknown() {
+        return mem::callVFunc<IClientUnknown*>(this, 0);
+    }
+
+    constexpr CClientClass* GetClientClass() {
+        return mem::callVFunc<CClientClass*>(this, 2);
+    }
+
+    constexpr bool IsDormant() {
+        return mem::callVFunc<bool>(this, 9);
+    }
+
+    constexpr int GetIndex() {
+        return mem::callVFunc<int>(this, 10);
+    }
+};
+
+class IClientEntity : public IClientUnknown, public IClientRenderable, public IClientNetworkable {
+public:
+};
+
+class CEntity : public IClientEntity {
 public:
     enum flags : int {
         FL_ONGROUND = (1 << 0),
@@ -40,6 +102,7 @@ public:
         FL_UNBLOCKABLE_BY_PLAYER = (1 << 31)
     };
 
+public:
     enum EWeaponType : int {
         WEAPONTYPE_KNIFE = 0,
         WEAPONTYPE_PISTOL = 1,
@@ -59,25 +122,6 @@ public:
         WEAPONTYPE_MELEE = 16
     };
 
-    NETVAR(m_bSpotted, "CBaseEntity->m_bSpotted", bool)
-};
-
-// all written indices here is 0xcafeed cause I dont know them lol :smiling_imp:
-
-class IClientUnknown {
 public:
-    constexpr CEntity* GetBaseEntity() {
-        return mem::callVFunc<CEntity*>(this, 0xcafeed);
-    }
-};
-
-class IClientRenderable {
-public:
-    constexpr IClientRenderable* GetIClientUnknown() {
-        return mem::callVFunc<IClientRenderable*>(this, 0xcafeed);
-    }
-};
-
-class CModel {
-public:
+    NETVAR(GetFlags, "CBasePlayer->m_fFlags", int);
 };
