@@ -1,13 +1,26 @@
 #pragma once
 
-#include "../context.hpp"
+class IClientEntity;
+class IBaseClientDLL;
+class IClientEntityList;
+class IClientModeShared;
+class IEngineTrace;
+class IEngineVGui;
+class IGlobalVars;
+class IGlowManager;
+class IMaterialSystem;
+class IStudioRender;
+class ISurface;
+class IVDebugOverlay;
+class IVEngineClient;
+class IVModelInfo;
+class IVPanel;
 
 #include "../sdk/interfaces/ibaseclientdll.hpp"
 #include "../sdk/interfaces/icliententitylist.hpp"
 #include "../sdk/interfaces/iclientmodeshared.hpp"
 #include "../sdk/interfaces/ienginetrace.hpp"
 #include "../sdk/interfaces/ienginevgui.hpp"
-#include "../sdk/interfaces/ibaseclientdll.hpp"
 #include "../sdk/interfaces/iglobalvars.hpp"
 #include "../sdk/interfaces/iglowmanager.hpp"
 #include "../sdk/interfaces/imaterialsystem.hpp"
@@ -17,7 +30,6 @@
 #include "../sdk/interfaces/ivengineclient.hpp"
 #include "../sdk/interfaces/ivmodelinfo.hpp"
 #include "../sdk/interfaces/ivpanel.hpp"
-
 namespace interfaces {
     void setup();
 
@@ -38,7 +50,5 @@ namespace interfaces {
     inline IVEngineClient* engine = nullptr;
     inline IVModelInfo* modelInfo = nullptr;
     inline IVPanel* panel = nullptr;
-
-    inline void* keyValuesSystem = nullptr;
 
 }
