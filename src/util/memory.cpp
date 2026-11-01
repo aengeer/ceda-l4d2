@@ -3,16 +3,6 @@
 #include "../context.hpp"
 
 void mem::setup() {
-    // return addresses
-    uint8_t* allocKeyValuesEngine = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
-    uint8_t* allocKeyValuesClient = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
-    uint8_t* insertIntoTree = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
-
-    // functions
-    uint8_t* keyValuesFromString = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
-
-    // interfaces
-    uint8_t* glowManager = patternScan("engine.dll", "? ? ? ? ? ? ? ?");
 }
 uint8_t* mem::patternScan(const char* moduleName, const char* pattern) {
     static auto PatternToByte = [](const char* pattern) -> const std::vector<int> {

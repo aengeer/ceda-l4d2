@@ -4,12 +4,12 @@
 namespace mem {
     void setup();
 
-    template <typename T, typename... Args>
+    template <typename ReturnFunction, typename... Args>
 
-    inline T callVFunc(void* thisPtr, size_t index, Args... args) {
+    constexpr ReturnFunction callVFunc(void* thisPtr, size_t index, Args... args) {
         void** vtable = *reinterpret_cast<void***>(thisPtr);
 
-        using Function = T(__thiscall*)(void*, decltype(args)...);
+        using Function = ReturnFunction(__thiscall*)(void*, decltype(args)...);
         Function function = reinterpret_cast<Function>(vtable[index]);
 
         return function(thisPtr, args...);
@@ -24,15 +24,5 @@ namespace mem {
     }
 
     uint8_t* patternScan(const char* moduleName, const char* pattern);
-    // return addresses
-    inline uint8_t* allocKeyValuesEngine = nullptr;
-    inline uint8_t* allocKeyValuesClient = nullptr;
-    inline uint8_t* insertIntoTree = nullptr;
-
-    // functions
-    inline uint8_t* keyValuesFromString = nullptr;
-
-    // interfaces
-    inline uint8_t* glowManager = nullptr;
 
 }  // namespace mem
