@@ -3,6 +3,7 @@ project(CEDA)
 
 set(CMAKE_CXX_STANDARD 20) 
 set(CMAKE_CXX_STANDARD_REQUIRED TRUE)
+set(POLYHOOK_BUILD_STATIC_RUNTIME OFF CACHE BOOL "" FORCE)
 
 include(FetchContent)
 
@@ -14,13 +15,11 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(PolyHook_2)
 
-file (GLOB_RECURSE PROJECT_SOURCES "src/*.cpp" "src/*.hpp")
+file(GLOB_RECURSE PROJECT_SOURCES "src/*.cpp" "src/*.hpp")
 
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang")
     add_compile_options(-Wno-unused-command-line-argument)
 endif()
-
-
 
 add_library(${PROJECT_NAME} SHARED ${PROJECT_SOURCES})
 
@@ -35,6 +34,9 @@ ${CMAKE_BINARY_DIR}/_deps/polyhook_2-src/zydis/include
 ${CMAKE_BINARY_DIR}/_deps/polyhook_2-src/zydis/dependencies/zycore/include
 
 )
+
+
+
 
 
 
