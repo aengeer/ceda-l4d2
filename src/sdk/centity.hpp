@@ -2,7 +2,7 @@
 #include "../core/netvars.hpp"
 #include "../util/memory.hpp"
 #include "cclientclass.hpp"
-
+class IClientUnknown;
 class IClientRenderable;
 class IClientNetworkable;
 class CEntity;
@@ -10,36 +10,30 @@ class CEntity;
 class CModel {
 public:
 };
-// all written indices here is 0xcafeed cause I dont know them lol :smiling_imp:
 
 class IClientUnknown {
-public:
-    constexpr IClientRenderable* GetClientRenderable() {
-        return mem::callVFunc<IClientRenderable*>(this, 5);
-    }
+    // public:
+    //     constexpr IClientUnknown* GetIClientUnknown() {
+    //         return mem::callVFunc<IClientUnknown*>(this, 0);
+    //     }
+    //     constexpr IClientNetworkable* GetClientNetworkable() {
+    //         return mem::callVFunc<IClientNetworkable*>(this, 5);
+    //     }
 
-    constexpr IClientNetworkable* GetClientNetworkable() {
-        return mem::callVFunc<IClientNetworkable*>(this, 6);
-    }
-
-    constexpr CEntity* GetBaseEntity() {
-        return mem::callVFunc<CEntity*>(this, 7);
-    }
+    //     constexpr CEntity* GetBaseEntity() {
+    //         return mem::callVFunc<CEntity*>(this, 8);
+    //     }
 };
 
 class IClientRenderable {
 public:
-    constexpr IClientUnknown* GetIClientUnknown() {
-        return mem::callVFunc<IClientUnknown*>(this, 0);
-    }
-
     constexpr CModel* GetModel() {
-        return mem::callVFunc<CModel*>(this, 8);
+        return mem::callVFunc<CModel*>(this, 7);
     }
 
-    constexpr bool SetupBones(void* out, int maxBones, int boneMask, float currentTime) {
-        return mem::callVFunc<bool>(this, 13, out, maxBones, boneMask, currentTime);
-    }
+    // constexpr bool SetupBones(void* out, int maxBones, int boneMask, float currentTime) {
+    //     return mem::callVFunc<bool>(this, 13, out, maxBones, boneMask, currentTime);
+    // } idk for sure
 };
 
 class IClientNetworkable {
@@ -49,15 +43,15 @@ public:
     }
 
     constexpr CClientClass* GetClientClass() {
-        return mem::callVFunc<CClientClass*>(this, 2);
+        return mem::callVFunc<CClientClass*>(this, 1);
     }
 
     constexpr bool IsDormant() {
-        return mem::callVFunc<bool>(this, 9);
+        return mem::callVFunc<bool>(this, 7);
     }
 
-    constexpr int GetIndex() {
-        return mem::callVFunc<int>(this, 10);
+    constexpr int entIndex() {
+        return mem::callVFunc<int>(this, 8);
     }
 };
 
