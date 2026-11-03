@@ -24,6 +24,8 @@ void interfaces::setup() {
 
     engine = Capture<IVEngineClient>("client.dll", "VEngineClient013");
     entityList = Capture<IClientEntityList>("client.dll", "VClientEntityList003");
+
+    engineTrace = Capture<IEngineTrace>("engine.dll", "EngineTraceClient003");
 }
 
 template <typename Interface>
