@@ -15,7 +15,7 @@ namespace netvars {
 
     void setup();
 
-    void dump(const std::string_view base, CRecvTable* table, const uint32_t offset = 0);
+    void dump(const std::string_view base, CRecvTable* table, const unsigned int offset = 0);
 
-    inline std::unordered_map<uint32_t, uint32_t> data = {};
+    inline std::unordered_map<unsigned int, unsigned int> data = {};
 }

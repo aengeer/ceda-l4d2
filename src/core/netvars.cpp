@@ -10,7 +10,7 @@ void netvars::setup() {
             netvars::dump(client->networkName, table, 0);
 }
 
-void netvars::dump(const std::string_view base, CRecvTable* table, const uint32_t offset) {
+void netvars::dump(const std::string_view base, CRecvTable* table, const unsigned int offset) {
     for (auto i = 0; i < table->count; ++i) {
         const CRecvProp* prop = &table->props[i];
 
