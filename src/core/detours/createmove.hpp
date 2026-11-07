@@ -1,20 +1,24 @@
 #pragma once
-#include <cstdint>
+
 #include "../hooks.hpp"
 #include "../interfaces.hpp"
-#include "polyhook2/Misc.hpp"
 #include "../globals.hpp"
+#include "../../hacks/hacks.hpp"
+
+#include "polyhook2/Misc.hpp"
 
 bool __stdcall hooks::createMove(float frameTime, CUserCmd* cmd) {
-    const bool result = PLH::FnCast(reinterpret_cast<uint64_t>(hooks::createMove), &hooks::createMoveOg);
-
     if (!cmd || !cmd->commandNumber) {
-        return result;
+        return PLH::FnCast(hooks::createMoveOg, &hooks::createMove)(frameTime, cmd);
     }
+
+    const bool result = PLH::FnCast(hooks::createMoveOg, &hooks::createMove)(frameTime, cmd);
 
     CEntity* localPlayer = globals::getLocalPlayer();
 
-    if (localPlayer && localPlayer->isAlive)
+    if (localPlayer && localPlayer->isAlive()) {
+        hacks::misc::runBunnyhop(cmd);
+    }
 
-        return false;
+    return result;
 }
