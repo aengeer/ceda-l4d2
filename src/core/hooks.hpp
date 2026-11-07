@@ -1,9 +1,10 @@
 #pragma once
-#include <memory>
 #include "../context.hpp"
+
 #include "interfaces.hpp"
 #include "../sdk/cusercmd.hpp"
-#include "../../build/_deps/polyhook_2-src/polyhook2/Virtuals/VFuncSwapHook.hpp"
+
+#include "polyhook2/Virtuals/VFuncSwapHook.hpp"
 
 namespace hooks {
     void setup();

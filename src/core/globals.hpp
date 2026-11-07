@@ -1,4 +1,5 @@
 #pragma once
+
 #include "../sdk/interfaces/icliententitylist.hpp"
 
 class CEntity;

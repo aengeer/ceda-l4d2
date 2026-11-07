@@ -1,6 +1,8 @@
 #include "globals.hpp"
 #include "interfaces.hpp"
+
 #include "../sdk/interfaces/ivengineclient.hpp"
+
 CEntity* globals::getLocalPlayer() {
     CEntity* localPlayer = nullptr;
 
