@@ -1,5 +1,6 @@
-#include "netvars.hpp"
 #include "../util/hash.hpp"
+
+#include "netvars.hpp"
 #include "interfaces.hpp"
 
 class CClientClass;
