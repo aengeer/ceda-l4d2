@@ -1,8 +1,6 @@
 #include "../context.hpp"
+
 #include "interfaces.hpp"
-#include <libloaderapi.h>
-#include <minwindef.h>
-#include <cstddef>
 
 void interfaces::setup() {
     client = Capture<IBaseClientDLL>("client.dll", "VClient018");
