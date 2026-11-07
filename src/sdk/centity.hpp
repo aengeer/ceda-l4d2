@@ -117,5 +117,11 @@ public:
     };
 
 public:
-    NETVAR(GetFlags, "CBasePlayer->m_fFlags", int);
+    NETVAR(GetFlags, "C_BasePlayer->m_fFlags", int);
+    NETVAR(m_lifeState, "C_BasePlayer->m_lifeState", int);
+
+public:
+    bool isAlive() {
+        return this->m_lifeState() == 0;
+    }
 };
