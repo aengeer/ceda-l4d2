@@ -1,13 +1,20 @@
-#include "core/interfaces.hpp"
-#include "util/memory.hpp"
-#define WIN32_LEAN_AND_MEAN
-
 #include "context.hpp"
+
+#include "util/memory.hpp"
+
 #include "core/hooks.hpp"
+#include "core/interfaces.hpp"
+#include "core/debug.hpp"
+
+#define WIN32_LEAN_AND_MEAN
 
 DWORD WINAPI Setup(LPVOID lpReserved) {
     AllocConsole();
     freopen_s((FILE**)stdout, "CONOUT$", "w", stdout);
+
+#ifdef DEBUG
+    debug::setup();
+#endif
 
     mem::setup();
     interfaces::setup();
@@ -36,18 +43,6 @@ BOOL WINAPI DllMain(HINSTANCE hinstDLL,  // handle to DLL module
             if (auto hHandle = CreateThread(nullptr, 0, Setup, hinstDLL, 0, nullptr)) {
                 CloseHandle(hHandle);
             }
-            break;
-
-        case DLL_THREAD_ATTACH:
-            // Do thread-specific initialization.
-            break;
-
-        case DLL_THREAD_DETACH:
-            // Do thread-specific cleanup.
-            break;
-
-        case DLL_PROCESS_DETACH:
-            // Perform any necessary cleanup.
             break;
     }
     return TRUE;  // Successful DLL_PROCESS_ATTACH.
