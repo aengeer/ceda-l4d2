@@ -12,21 +12,25 @@ void netvars::setup() {
 }
 
 void netvars::dump(const std::string_view base, CRecvTable* table, const unsigned int offset) {
-    for (auto i = 0; i < table->count; ++i) {
-        const CRecvProp* prop = &table->props[i];
+    for (auto i = 0; i < table->m_nProps; ++i) {
+        const CRecvProp* prop = &table->m_pProps[i];
 
-        if (!prop)
+        if (!prop || !prop->m_pVarName)
             continue;
 
-        if (isdigit(prop->name[0]))
+        if (isdigit(prop->m_pVarName[0]))
             continue;
 
-        if (hash::runTime(prop->name) == hash::compileTime("baseclass"))
+        if (hash::runTime(prop->m_pVarName) == hash::compileTime("baseclass"))
             continue;
 
-        if (prop->type == ESendPropType::DATATABLE && prop->table && prop->table->name[0] == 'D')
-            netvars::dump(base, prop->table, offset + prop->offset);
+        if (prop->m_RecvType == ESendPropType::DATATABLE && prop->m_pDataTable) {
+            netvars::dump(base, prop->m_pDataTable, offset + prop->m_Offset);
+        }
 
-        netvars::data[hash::runTime(std::format("{}->{}", base, prop->name).c_str())] = offset + prop->offset;
+        auto name = std::format("{}->{}", base, prop->m_pVarName);
+        netvars::data[hash::runTime(name.c_str())] = offset + prop->m_Offset;
+
+        // std::clog << name << " = 0x" << std::hex << (offset + prop->m_Offset) << std::endl;
     }
 }
