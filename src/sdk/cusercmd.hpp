@@ -34,21 +34,18 @@ public:
     };
 
     void* vmt;
-    int commandNumber;
-    int tickCount;
-    int viewAngles;
-    CVector aimDirection;
-    float forwardMove;
-    float sideMove;
-    float upMove;
-    int buttons;
-    char impulse;
-    int weaponSelect;
-    int weaponSubType;
-    int randomSeed;
-    short mouseDeltaX;
-    short mouseDeltaY;
-    bool hasBeenPredicted;
-    CVector headAngles;
-    CVector headOffset;
+    int commandNumber;      // +0x04
+    int tickCount;          // +0x08
+    CVector viewAngles;     // +0x0C
+    float forwardMove;      // +0x18
+    float sideMove;         // +0x1C
+    float upMove;           // +0x20
+    int buttons;            // +0x24
+    unsigned char impulse;  // +0x28
+    int weaponSelect;       // +0x2C
+    int weaponSubtype;      // +0x30
+    int randomSeed;         // +0x34
+    short mouseDeltaX;      // +0x38
+    short mouseDeltaY;      // +0x3A
+    bool hasBeenPredicted;  // +0x3C
 };
