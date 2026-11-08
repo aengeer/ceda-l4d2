@@ -6,6 +6,6 @@
 class IBaseClientDLL {
 public:
     constexpr CClientClass* GetAllClasses() {
-        return mem::callVFunc<CClientClass*>(this, 0xcafeed);
+        return mem::callVFunc<CClientClass*>(this, 7);
     }
 };
