@@ -7,12 +7,12 @@
 
 #include "polyhook2/Misc.hpp"
 
-bool __stdcall hooks::createMove(float frameTime, CUserCmd* cmd) {
+bool __fastcall hooks::createMove(void* ecx, void* edx, float frameTime, CUserCmd* cmd) {
     if (!cmd || !cmd->commandNumber) {
-        return PLH::FnCast(hooks::createMoveOg, &hooks::createMove)(frameTime, cmd);
+        return PLH::FnCast(hooks::createMoveOg, &hooks::createMove)(ecx, edx, frameTime, cmd);
     }
 
-    const bool result = PLH::FnCast(hooks::createMoveOg, &hooks::createMove)(frameTime, cmd);
+    const bool result = PLH::FnCast(hooks::createMoveOg, &hooks::createMove)(ecx, edx, frameTime, cmd);
 
     CEntity* localPlayer = globals::getLocalPlayer();
 
