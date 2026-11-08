@@ -23,7 +23,7 @@ class CDataVariant {
         INT64 Int64;
     };
 
-    ESendPropType type;
+    ESendPropType m_type;
 };
 
 class CRecvProp;
@@ -37,29 +37,30 @@ public:
 
 class CRecvTable {
 public:
-    CRecvProp* props;
-    int count;
-    void* decoder;
-    char* name;
-    bool isInitialized;
-    bool inMainList;
+    CRecvProp* m_pProps;
+    int m_nProps;
+    int m_count;
+    void* m_decoder;
+    char* m_name;
+    bool m_isInitialized;
+    bool m_inMainList;
 };
 
 class CRecvProp {
 public:
-    char* name;
-    ESendPropType type;
-    int flags;
-    int stringBufferSize;
-    bool isInsideArray;
-    const void* extraData;
-    CRecvProp* prop;
-    void* arrayLengthProxyFn;
-    void* proxyFn;
-    void* dataTableProxyFn;
-    CRecvTable* table;
-    unsigned int offset;
-    int stride;
-    int elements;
-    const char* parentPropName;
+    const char* m_pVarName;
+    ESendPropType m_RecvType;
+    int m_Flags;
+    int m_StringBufferSize;
+    bool m_bInsideArray;
+    const void* m_pExtraData;
+    CRecvProp* m_pArrayProp;
+    void* m_ArrayLengthProxy;
+    void* m_ProxyFn;
+    void* m_DataTableProxyFn;
+    CRecvTable* m_pDataTable;
+    int m_Offset;
+    int m_ElementStride;
+    int m_nElements;
+    const char* m_pParentArrayPropName;
 };
