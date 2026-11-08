@@ -30,6 +30,7 @@ class IVPanel;
 #include "../sdk/interfaces/ivengineclient.hpp"
 #include "../sdk/interfaces/ivmodelinfo.hpp"
 #include "../sdk/interfaces/ivpanel.hpp"
+
 namespace interfaces {
     void setup();
 
