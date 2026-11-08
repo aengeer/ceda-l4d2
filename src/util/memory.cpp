@@ -4,6 +4,7 @@
 
 void mem::setup() {
 }
+
 uint8_t* mem::patternScan(const char* moduleName, const char* pattern) {
     static auto PatternToByte = [](const char* pattern) -> const std::vector<int> {
         std::vector<int> bytes = {};
