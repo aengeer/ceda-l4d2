@@ -1,9 +1,11 @@
 #include "../context.hpp"
 
+#include "../util/memory.hpp"
+
 #include "interfaces.hpp"
 
 void interfaces::setup() {
-    client = Capture<IBaseClientDLL>("client.dll", "VClient018");
+    client = Capture<IBaseClientDLL>("client.dll", "VClient016");
 
     /*.text:100A8A10                                                 CHLClient__HudProcessInput proc near    ; DATA XREF: .rdata:10564440↓o
         .text:100A8A10 55                                                              push    ebp
@@ -18,9 +20,13 @@ void interfaces::setup() {
 
     // GetClientMode is dword so pointer is F8 F7 17 00 so 4 bytes before that pointer is those bytes that I should skip to access GetClientMode :kafif:
 
-    clientMode = **reinterpret_cast<IClientModeShared***>((*reinterpret_cast<unsigned int**>(client))[9] + 4);
+    uintptr_t relOffsetAddr = (*reinterpret_cast<uintptr_t**>(client))[9] + 4;
+    uintptr_t getClientModeAddr = mem::relativeToAbsolute(relOffsetAddr);
+    using GetClientModeFn = IClientModeShared*(__cdecl*)();
 
-    engine = Capture<IVEngineClient>("client.dll", "VEngineClient013");
+    clientMode = reinterpret_cast<GetClientModeFn>(getClientModeAddr)();
+    // clientMode = **reinterpret_cast<IClientModeShared***>((*reinterpret_cast<unsigned int**>(client))[9] + 4);
+    engine = Capture<IVEngineClient>("engine.dll", "VEngineClient013");
     entityList = Capture<IClientEntityList>("client.dll", "VClientEntityList003");
 
     engineTrace = Capture<IEngineTrace>("engine.dll", "EngineTraceClient003");
@@ -29,21 +35,15 @@ void interfaces::setup() {
 template <typename Interface>
 
 Interface* interfaces::Capture(const char* moduleName, const char* interfaceName) {
-    HMODULE hHandle = GetModuleHandleA(moduleName);
+    const HINSTANCE hHandle = GetModuleHandleA(moduleName);
 
     if (!hHandle) {
         return nullptr;
     }
 
-    FARPROC functionAddress = GetProcAddress(hHandle, interfaceName);
+    using CreateInterfaceFn = Interface*(__cdecl*)(const char*, int*);
+    const CreateInterfaceFn createInterface =
+        reinterpret_cast<CreateInterfaceFn>(GetProcAddress(hHandle, "CreateInterface"));
 
-    if (!functionAddress) {
-        return nullptr;
-    }
-
-    using Function = Interface* (*)(const char*, int*);
-
-    Function CreateInterface = reinterpret_cast<Function>(functionAddress);
-
-    return CreateInterface(interfaceName, nullptr);
+    return createInterface(interfaceName, nullptr);
 }
