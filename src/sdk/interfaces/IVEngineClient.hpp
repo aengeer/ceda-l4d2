@@ -1,5 +1,6 @@
 #pragma once
 #include "../../util/memory.hpp"
+
 #include "../centity.hpp"
 
 class IVEngineClient {
