@@ -1,4 +1,5 @@
 #pragma once
+#include <cstdint>
 #include "../context.hpp"
 
 #include "interfaces.hpp"
@@ -19,9 +20,9 @@ namespace hooks {
     inline uint64_t paintTraverseOg = 0;
     inline uint64_t createMoveOg = 0;
 
-    inline void* __stdcall allocKeysValuesMemory(const int size);
-    inline void* __stdcall paintTraverse(IVPanel* panel);
-    inline bool __stdcall createMove(float frameTime, CUserCmd*);
+    inline void* __fastcall allocKeysValuesMemory(const int size);
+    inline void* __fastcall paintTraverse(IVPanel* panel);
+    inline bool __fastcall createMove(void* ecx, void* edx, float frameTime, CUserCmd* cmd);
 
     // using allocKeysValuesMemoryFn = void*(__thiscall*)(void*, const int);
     // using paintTraverseFn = void*(__thiscall*)(IVPanel * panel);
