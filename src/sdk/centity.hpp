@@ -117,11 +117,13 @@ public:
     };
 
 public:
-    NETVAR(GetFlags, "C_BasePlayer->m_fFlags", int);
-    NETVAR(m_lifeState, "C_BasePlayer->m_lifeState", int);
+    NETVAR(GetFlags, "CBasePlayer->m_fFlags", int);
+    NETVAR(m_lifeState, "CBasePlayer->m_lifeState", unsigned char);
 
 public:
     bool isAlive() {
+        std::clog << "this=0x" << std::hex << (uintptr_t)this
+                  << " lifeState=" << (int)this->m_lifeState() << "\n";
         return this->m_lifeState() == 0;
     }
 };
