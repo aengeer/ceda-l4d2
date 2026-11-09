@@ -15,12 +15,14 @@ FetchContent_Declare(
     PolyHook_2
     GIT_REPOSITORY https://github.com/stevemk14ebr/polyhook_2_0.git
     GIT_TAG master
+    GIT_SHALLOW TRUE
 )
 
 FetchContent_Declare(
     spdlog
     GIT_REPOSITORY https://github.com/gabime/spdlog.git
-    GIT_TAG master
+    GIT_TAG v1.17.0
+    GIT_SHALLOW TRUE
 )
 
 
