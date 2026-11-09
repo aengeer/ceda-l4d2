@@ -1,6 +1,7 @@
 #include "context.hpp"
 
-#include "util/memory.hpp"
+#include "util/mem.hpp"
+#include "util/log.hpp"
 
 #include "core/hooks.hpp"
 #include "core/interfaces.hpp"
@@ -9,8 +10,7 @@
 #define WIN32_LEAN_AND_MEAN
 
 DWORD WINAPI Setup(LPVOID lpReserved) {
-    AllocConsole();
-    freopen_s((FILE**)stdout, "CONOUT$", "w", stdout);
+    logs::setup();
 
 #ifdef DEBUG
     debug::setup();
