@@ -1,6 +1,6 @@
 #pragma once
 #include "../core/netvars.hpp"
-#include "../util/memory.hpp"
+#include "../util/mem.hpp"
 #include "cclientclass.hpp"
 class IClientUnknown;
 class IClientRenderable;
@@ -122,8 +122,6 @@ public:
 
 public:
     bool isAlive() {
-        std::clog << "this=0x" << std::hex << (uintptr_t)this
-                  << " lifeState=" << (int)this->m_lifeState() << "\n";
         return this->m_lifeState() == 0;
     }
 };

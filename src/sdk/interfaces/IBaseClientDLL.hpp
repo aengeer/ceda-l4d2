@@ -1,7 +1,7 @@
 #pragma once
 
 #include "../cclientclass.hpp"
-#include "../../util/memory.hpp"
+#include "../../util/mem.hpp"
 
 class IBaseClientDLL {
 public:

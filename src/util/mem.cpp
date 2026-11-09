@@ -1,8 +1,10 @@
-#include "memory.hpp"
+#include "mem.hpp"
+#include "log.hpp"
 
 #include "../context.hpp"
 
 void mem::setup() {
+    logs::LOG("aaa");
 }
 
 uint8_t* mem::patternScan(const char* moduleName, const char* pattern) {

@@ -1,5 +1,5 @@
 #pragma once
-#include "../../util/memory.hpp"
+#include "../../util/mem.hpp"
 #include "../centity.hpp"
 
 class IClientEntityList {
