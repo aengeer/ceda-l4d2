@@ -1,10 +1,10 @@
-#include "hacks.hpp"
-#include "../sdk/cusercmd.hpp"
+#include "misc.hpp"
 #include "../core/globals.hpp"
 #include "../core/interfaces.hpp"
+#include "../sdk/cusercmd.hpp"
 
-void hacks::misc::runBunnyhop(CUserCmd* cmd) {
-    CEntity* localPlayer = globals::getLocalPlayer();
+void misc::runBunnyhop(CUserCmd *cmd) {
+    CEntity *localPlayer = globals::getLocalPlayer();
 
     if (!(localPlayer->GetFlags() & CEntity::FL_ONGROUND)) {
         cmd->buttons &= ~CUserCmd::IN_JUMP;
