@@ -1,10 +1,11 @@
 #include "mem.hpp"
-#include "log.hpp"
+#include "../log/log.hpp"
 
 #include "../context.hpp"
 
 void mem::setup() {
-    logs::LOG("aaa");
+    logs::LOG("Random mem:: LOG");
+    logs::ERR("Random mem:: ERR");
 }
 
 uint8_t* mem::patternScan(const char* moduleName, const char* pattern) {
@@ -33,8 +34,8 @@ uint8_t* mem::patternScan(const char* moduleName, const char* pattern) {
         return nullptr;
 
     const PIMAGE_DOS_HEADER dosHeader = reinterpret_cast<PIMAGE_DOS_HEADER>(handle);
-    const PIMAGE_NT_HEADERS ntHeaders =
-        reinterpret_cast<PIMAGE_NT_HEADERS>(reinterpret_cast<uint8_t*>(handle) + dosHeader->e_lfanew);
+    const PIMAGE_NT_HEADERS ntHeaders = reinterpret_cast<PIMAGE_NT_HEADERS>(
+        reinterpret_cast<uint8_t*>(handle) + dosHeader->e_lfanew);
 
     const uintptr_t size = ntHeaders->OptionalHeader.SizeOfImage;
     const std::vector<int> bytes = PatternToByte(pattern);
