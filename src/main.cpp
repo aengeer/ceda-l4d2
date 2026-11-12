@@ -1,11 +1,12 @@
 #include "context.hpp"
 
+#include "util/debug.hpp"
 #include "util/mem.hpp"
-#include "util/log.hpp"
+
+#include "log/log.hpp"
 
 #include "core/hooks.hpp"
 #include "core/interfaces.hpp"
-#include "core/debug.hpp"
 
 #define WIN32_LEAN_AND_MEAN
 
