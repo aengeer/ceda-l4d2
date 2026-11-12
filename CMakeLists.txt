@@ -8,6 +8,13 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(CMAKE_CXX_STANDARD 20) 
 set(CMAKE_CXX_STANDARD_REQUIRED TRUE)
 set(POLYHOOK_BUILD_STATIC_RUNTIME OFF CACHE BOOL "" FORCE)
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "Build static libraries" FORCE)
+set(FT_DISABLE_ZLIB ON CACHE BOOL "" FORCE)
+set(FT_DISABLE_BZIP2 ON CACHE BOOL "" FORCE)
+set(FT_DISABLE_PNG ON CACHE BOOL "" FORCE)
+set(FT_DISABLE_HARFBUZZ ON CACHE BOOL "" FORCE)
+set(FT_DISABLE_BROTLI ON CACHE BOOL "" FORCE)
+
 
 include(FetchContent)
 
@@ -26,8 +33,37 @@ FetchContent_Declare(
 )
 
 
-FetchContent_MakeAvailable(PolyHook_2)
-FetchContent_MakeAvailable(spdlog)
+
+FetchContent_Declare(
+    freetype
+    GIT_REPOSITORY https://github.com/freetype/freetype.git
+    GIT_TAG master 
+    GIT_SHALLOW TRUE
+)
+
+FetchContent_Declare(
+    RmlUi
+    GIT_REPOSITORY https://github.com/mikke89/RmlUi.git
+    GIT_TAG 6.3
+    GIT_SHALLOW TRUE 
+)
+
+
+FetchContent_MakeAvailable(freetype)
+
+
+
+if(NOT TARGET Freetype::Freetype)
+    add_library(Freetype::Freetype ALIAS freetype)
+endif()
+set(CMAKE_DISABLE_FIND_PACKAGE_Freetype TRUE)
+
+
+FetchContent_MakeAvailable(PolyHook_2
+spdlog
+RmlUi
+)
+
 
 if(TARGET spdlog-utests)
     set_target_properties(spdlog-utests PROPERTIES EXCLUDE_FROM_ALL TRUE)
@@ -54,9 +90,12 @@ endif()
 add_library(${PROJECT_NAME} SHARED ${PROJECT_SOURCES})
 
 
-target_link_libraries(${PROJECT_NAME} PUBLIC PolyHook_2)
-target_link_libraries(${PROJECT_NAME} PUBLIC spdlog)
 
+target_link_libraries(${PROJECT_NAME} PUBLIC PolyHook_2
+    spdlog
+    RmlUi::RmlUi
+    freetype
+)
 
 # target_include_directories(${PROJECT_NAME} PRIVATE 
 
