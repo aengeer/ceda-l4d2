@@ -5,8 +5,8 @@
 class CEntity;
 namespace globals {
 
-    inline IClientEntity* clientEntity = nullptr;
+    inline IClientEntity *clientEntity = nullptr;
 
-    CEntity* getLocalPlayer();
+    CEntity *getLocalPlayer();
 
 }
