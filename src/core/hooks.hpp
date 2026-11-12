@@ -10,10 +10,13 @@
 namespace hooks {
     void setup();
 
-    inline void HOOK(PLH::VFuncMap &hookMap, size_t index, uint64_t funcAddress,
-                     PLH::VFuncMap &originalMap, std::unique_ptr<PLH::VFuncSwapHook> &hk,
-                     uint64_t classAddress, uint64_t &originalFunction) {
-
+    inline void HOOK(PLH::VFuncMap& hookMap,
+                     size_t index,
+                     uint64_t funcAddress,
+                     PLH::VFuncMap& originalMap,
+                     std::unique_ptr<PLH::VFuncSwapHook>& hk,
+                     uint64_t classAddress,
+                     uint64_t& originalFunction) {
         hookMap = {
             {static_cast<unsigned short>(index), funcAddress}
         };
@@ -38,9 +41,9 @@ namespace hooks {
     inline uint64_t paintTraverseOg = 0;
     inline uint64_t createMoveOg = 0;
 
-    inline void *__fastcall allocKeysValuesMemory(const int size);
-    inline void *__fastcall paintTraverse(IVPanel *panel);
-    inline bool __fastcall createMove(void *ecx, void *edx, float frameTime, CUserCmd *cmd);
+    inline void* __fastcall allocKeysValuesMemory(const int size);
+    inline void* __fastcall paintTraverse(IVPanel* panel);
+    inline bool __fastcall createMove(void* ecx, void* edx, float frameTime, CUserCmd* cmd);
 
     // using allocKeysValuesMemoryFn = void*(__thiscall*)(void*, const int);
     // using paintTraverseFn = void*(__thiscall*)(IVPanel * panel);
@@ -50,4 +53,4 @@ namespace hooks {
     // inline createMoveFn createMoveOriginal = nullptr;
     // inline paintTraverseFn paintTraverseOriginal = nullptr;
 
-} // namespace hooks
+}  // namespace hooks

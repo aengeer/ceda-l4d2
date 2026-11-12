@@ -1,9 +1,9 @@
 #pragma once
 
+#include "../../features/misc.hpp"
+#include "../globals.hpp"
 #include "../hooks.hpp"
 #include "../interfaces.hpp"
-#include "../globals.hpp"
-#include "../../hacks/hacks.hpp"
 
 #include "polyhook2/Misc.hpp"
 
@@ -12,12 +12,13 @@ bool __fastcall hooks::createMove(void* ecx, void* edx, float frameTime, CUserCm
         return PLH::FnCast(hooks::createMoveOg, &hooks::createMove)(ecx, edx, frameTime, cmd);
     }
 
-    const bool result = PLH::FnCast(hooks::createMoveOg, &hooks::createMove)(ecx, edx, frameTime, cmd);
+    const bool result =
+        PLH::FnCast(hooks::createMoveOg, &hooks::createMove)(ecx, edx, frameTime, cmd);
 
     CEntity* localPlayer = globals::getLocalPlayer();
 
     if (localPlayer && localPlayer->isAlive()) {
-        hacks::misc::runBunnyhop(cmd);
+        misc::runBunnyhop(cmd);
     }
 
     return result;
