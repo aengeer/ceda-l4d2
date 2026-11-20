@@ -25,10 +25,9 @@ public:
     }
 
     inline CVector ToAngle() const {
-        return {
-            std::atan2(-z, std::hypot(x, y)) * (180.0f / std::numbers::pi_v<float>),
-            std::atan2(y, x) * (180.0f / std::numbers::pi_v<float>),
-            0.0f};
+        return {std::atan2(-z, std::hypot(x, y)) * (180.0f / std::numbers::pi_v<float>),
+                std::atan2(y, x) * (180.0f / std::numbers::pi_v<float>),
+                0.0f};
     }
 
     float x{}, y{}, z{};
