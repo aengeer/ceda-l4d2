@@ -89,12 +89,24 @@ endif()
 
 add_library(${PROJECT_NAME} SHARED ${PROJECT_SOURCES})
 
+if(DEFINED ENV{DXSDK_DIR})
+    
+    file(TO_CMAKE_PATH "$ENV{DXSDK_DIR}" DXSDK_DIR)
 
+    
+    target_include_directories(${PROJECT_NAME} PRIVATE "${DXSDK_DIR}/Include")
+    target_link_directories(${PROJECT_NAME} PRIVATE "${DXSDK_DIR}/Lib/x86")
+else()
+    message(FATAL_ERROR "DXSDK_DIR environment variable not found. INSTALL DIRECTX SDK JUNE 2010 RN!!!! .")
+endif()
 
 target_link_libraries(${PROJECT_NAME} PUBLIC PolyHook_2
     spdlog
     RmlUi::RmlUi
-    freetype
+    freetype    
+    d3d9.lib
+    d3dx9.lib
+    dxguid.lib
 )
 
 # target_include_directories(${PROJECT_NAME} PRIVATE 
