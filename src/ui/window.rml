@@ -1,0 +1,22 @@
+<rml>
+<head>
+    <title>Main Menu</title>
+    <!-- <link type="text/rcss" href="rml.rcss" /> -->
+ 
+       <link type="text/rcss" href="window.rcss" />
+</head>
+<body>
+    <div id="menu-overlay">
+        <div id="menu-panel">
+            <h1 id="game-title">FUCK NIGGERS</h1>
+            
+            <div id="button-list">
+                <button id="btn-play" class="menu-btn" onclick="start_game">Start Game</button>
+                <button id="btn-options" class="menu-btn" onclick="open_options">Options</button>
+                <button id="btn-credits" class="menu-btn" onclick="open_credits">Credits</button>
+                <button id="btn-quit" class="menu-btn quit" onclick="quit_game">Quit</button>
+            </div>
+        </div>
+    </div>
+</body>
+</rml>
