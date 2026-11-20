@@ -6,6 +6,7 @@ AllowShortFunctionsOnASingleLine: None
 AllowShortIfStatementsOnASingleLine: Never
 AllowShortLoopsOnASingleLine: false
 BasedOnStyle: Chromium
+ReflowComments: false
 UseTab: Never
 IndentWidth: 4
 TabWidth: 4

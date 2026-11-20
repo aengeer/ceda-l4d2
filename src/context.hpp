@@ -20,3 +20,5 @@
 #include <string_view>
 #include <cctype>
 #include <format>
+#include <d3d9.h>
+#include <d3dx9.h>
