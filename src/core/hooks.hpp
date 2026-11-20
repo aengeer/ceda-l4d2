@@ -5,7 +5,6 @@
 #include "interfaces.hpp"
 
 #include "polyhook2/Virtuals/VFuncSwapHook.hpp"
-#include <cstdint>
 
 namespace hooks {
     void setup();
@@ -36,14 +35,20 @@ namespace hooks {
     inline std::unique_ptr<PLH::VFuncSwapHook> allocKeysValuesMemoryHk;
     inline std::unique_ptr<PLH::VFuncSwapHook> paintTraverseHk;
     inline std::unique_ptr<PLH::VFuncSwapHook> createMoveHk;
+    inline std::unique_ptr<PLH::VFuncSwapHook> endSceneHk;
 
     inline uint64_t allocKeysValuesMemoryOg = 0;
     inline uint64_t paintTraverseOg = 0;
     inline uint64_t createMoveOg = 0;
+    inline uint64_t endSceneOg = 0;
 
     inline void* __fastcall allocKeysValuesMemory(const int size);
     inline void* __fastcall paintTraverse(IVPanel* panel);
     inline bool __fastcall createMove(void* ecx, void* edx, float frameTime, CUserCmd* cmd);
+    inline HRESULT __stdcall endScene(IDirect3DDevice9* pDevice);
+
+    inline IDirect3DDevice9* pDevice = nullptr;
+    inline IDirect3D9* pD3D = Direct3DCreate9(D3D_SDK_VERSION);
 
     // using allocKeysValuesMemoryFn = void*(__thiscall*)(void*, const int);
     // using paintTraverseFn = void*(__thiscall*)(IVPanel * panel);
