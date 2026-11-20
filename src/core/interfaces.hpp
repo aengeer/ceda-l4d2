@@ -1,5 +1,7 @@
 #pragma once
 
+#include "../context.hpp"
+
 class IClientEntity;
 class IBaseClientDLL;
 class IClientEntityList;
@@ -26,6 +28,7 @@ class IVPanel;
 #include "../sdk/interfaces/imaterialsystem.hpp"
 #include "../sdk/interfaces/istudiorender.hpp"
 #include "../sdk/interfaces/isurface.hpp"
+#include "../sdk/interfaces/ivengineview.hpp"
 #include "../sdk/interfaces/ivdebugoverlay.hpp"
 #include "../sdk/interfaces/ivengineclient.hpp"
 #include "../sdk/interfaces/ivmodelinfo.hpp"
@@ -47,9 +50,13 @@ namespace interfaces {
     inline IMaterialSystem* materialSystem = nullptr;
     inline IStudioRender* studioRender = nullptr;
     inline ISurface* surface = nullptr;
+    inline IVEngineView* engineView = nullptr;
     inline IVDebugOverlay* debugOverlay = nullptr;
     inline IVEngineClient* engine = nullptr;
     inline IVModelInfo* modelInfo = nullptr;
     inline IVPanel* panel = nullptr;
+
+    // third-party
+    inline IDirect3DDevice9* pDevice = nullptr;
 
 }
