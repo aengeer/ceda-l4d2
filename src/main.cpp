@@ -1,5 +1,8 @@
+#include "RmlUi/Core/Core.h"
+
 #include "context.hpp"
 
+#include "ui/ui.hpp"
 #include "util/debug.hpp"
 #include "util/mem.hpp"
 
@@ -21,10 +24,12 @@ DWORD WINAPI Setup(LPVOID lpReserved) {
     interfaces::setup();
     netvars::setup();
     hooks::setup();
+    // ui::setup();
 
     while (!GetAsyncKeyState(VK_DELETE))
         Sleep(200);
     hooks::unhook();
+    Rml::Shutdown();
 
     FreeConsole();
     FreeLibraryAndExitThread((HMODULE)lpReserved, 0);
