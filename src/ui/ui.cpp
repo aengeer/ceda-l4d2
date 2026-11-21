@@ -14,8 +14,6 @@
 #include "../core/interfaces.hpp"
 
 #include "ui.hpp"
-#include <winuser.h>
-#include <memory>
 
 void ui::setup() {
     screenWidth = GetSystemMetrics(SM_CXSCREEN);
@@ -36,7 +34,7 @@ void ui::setup() {
     if (context) {
         {
             Rml::ElementDocument* document =
-                context->LoadDocument("G:\\Development\\C++\\ceda-l4d2\\src\\ui\\window.rml");
+                context->LoadDocument("G:\\Development\\C++\\ceda-l4d2\\src\\ui\\menu\\window.rml");
             document->Show();
         }
 
@@ -74,14 +72,14 @@ void ui::draw() {
                 context->Render();
                 renderInterface->EndFrame();
 
-                if (GetAsyncKeyState(VK_INSERT) & 0x8000) {
-                    running = false;
-                }
+                // if (GetAsyncKeyState(VK_INSERT) & 0x8000) {
+                //     running = false;
+                // }
             }
 
-            if (!running && GetAsyncKeyState(VK_INSERT) & 0x8000) {
-                running = true;
-            }
+            // if (!running && GetAsyncKeyState(VK_INSERT) & 0x8000) {
+            //     running = true;
+            // }
 
             if (oldRenderTarget) {
                 interfaces::pDevice->SetRenderTarget(0, oldRenderTarget);
