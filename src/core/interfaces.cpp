@@ -47,6 +47,8 @@ void interfaces::setup() {
     if (pDeviceAddr) {
         pDevice = **reinterpret_cast<IDirect3DDevice9***>(pDeviceAddr + 1);
     }
+
+    surface = Capture<ISurface>("vguimatsurface.dll", "VGUI_Surface031");
 }
 
 template <typename Interface>
