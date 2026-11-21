@@ -1,0 +1,109 @@
+body {
+    font-family: Arial;
+    font-size: 14px;
+    color: #e0e0e0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Главное черное квадратное окно */
+#menu-window {
+    width: 300px;
+    background-color: #121214;
+    border: 1px #2a2a2e;
+    border-radius: 0px;
+    padding: 16px;
+    
+    position: absolute;
+    top: 20%;
+    left: 20%;
+}
+
+/* Шапка меню */
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+    border-bottom: 1px #222226;
+}
+
+.title {
+    font-weight: bold;
+    font-size: 15px;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.version {
+    font-size: 11px;
+    color: #6c6c75;
+    background-color: #1c1c21;
+    padding: 2px 6px;
+    border-radius: 0px;
+}
+
+/* Заголовки категорий */
+.section-title {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #787882;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.divider {
+    height: 1px;
+    background-color: #222226;
+    margin: 12px 0;
+}
+
+/* Строка с чекбоксом */
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    padding: 6px 8px;
+    margin-bottom: 4px;
+    border-radius: 0px;
+    cursor: pointer;
+}
+
+.checkbox-row:hover {
+    background-color: #1a1a1f;
+}
+
+/* Скрываем стандартный системный инпут */
+input[type="checkbox"] {
+    display: none;
+}
+
+/* Рисуем строго квадратный бокс */
+.custom-box {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-color: #1c1c21;
+    border: 1px #383842;
+    border-radius: 0px;
+    margin-right: 10px;
+}
+
+/* Состояние при наведении */
+.checkbox-row:hover .custom-box {
+    border-color: #585866;
+}
+
+/* Активное состояние */
+input[type="checkbox"]:checked + .custom-box {
+    background-color: #6366f1;
+    border-color: #6366f1;
+}
+
+.label-text {
+    color: #d4d4d8;
+}
+
+input[type="checkbox"]:checked ~ .label-text {
+    color: #ffffff;
+}
