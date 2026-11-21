@@ -11,11 +11,15 @@ namespace ui {
     inline unsigned short screenWidth;
     inline unsigned short screenHeight;
 
+    inline HWND gameWindow;
+
     inline std::unique_ptr<RenderInterface_DX9> renderInterface;
     inline std::unique_ptr<SystemInterface_Win32> systemInterface;
     inline Rml::Context* context;
     inline bool running;
 
     inline std::once_flag once_flag;
+
+    inline TextInputMethodEditor_Win32 ime_editor;
 
 }
