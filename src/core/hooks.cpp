@@ -4,10 +4,18 @@
 
 #include "interfaces.hpp"
 #include "hooks.hpp"
+
 #include "detours/createmove.hpp"
 #include "detours/endscene.hpp"
+#include "detours/wndproc.hpp"
 
 void hooks::setup() {
+    ui::gameWindow = FindWindowA("Valve001", nullptr);
+    if (ui::gameWindow) {
+        hooks::wndProcOg = reinterpret_cast<WNDPROC>(
+            SetWindowLongPtr(ui::gameWindow, -4, reinterpret_cast<LONG_PTR>(hooks::wndProc)));
+    }
+
     if (interfaces::pDevice) {
         hooks::HOOK(hookMap,
                     42,
@@ -42,5 +50,10 @@ void hooks::setup() {
 void hooks::unhook() {
     if (createMoveHk) {
         createMoveHk->unHook();
+    }
+    if (ui::gameWindow && hooks::wndProcOg) {
+        SetWindowLongPtrA(ui::gameWindow,
+                          GWLP_WNDPROC,
+                          reinterpret_cast<LONG_PTR>(hooks::wndProcOg));
     }
 }

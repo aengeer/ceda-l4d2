@@ -42,10 +42,13 @@ namespace hooks {
     inline uint64_t createMoveOg = 0;
     inline uint64_t endSceneOg = 0;
 
+    inline WNDPROC wndProcOg;
+
     inline void* __fastcall allocKeysValuesMemory(const int size);
     inline void* __fastcall paintTraverse(IVPanel* panel);
     inline bool __fastcall createMove(void* ecx, void* edx, float frameTime, CUserCmd* cmd);
     inline HRESULT __stdcall endScene(IDirect3DDevice9* pDevice);
+    inline LRESULT CALLBACK wndProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM lParam);
 
     inline IDirect3DDevice9* pDevice = nullptr;
     inline IDirect3D9* pD3D = Direct3DCreate9(D3D_SDK_VERSION);
