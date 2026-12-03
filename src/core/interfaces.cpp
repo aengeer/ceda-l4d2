@@ -17,9 +17,8 @@ void interfaces::setup() {
        ebp .text:100A8A20 FF E2                                                           jmp edx
         .text:100A8A20                                                 CHLClient__HudProcessInput
        endp*/
-    // this comm broke because of clangd)
-    // GetClientMode is dword so pointer is F8 F7 17 00 so 4 bytes before that pointer is those
-    // bytes that I should skip to access GetClientMode :kafif:
+
+    // haha clangd broke my comment :aubirthday:
 
     uintptr_t relOffsetAddr = (*reinterpret_cast<uintptr_t**>(client))[9] + 4;
     uintptr_t getClientModeAddr = mem::relativeToAbsolute(relOffsetAddr);
