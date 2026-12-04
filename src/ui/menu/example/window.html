@@ -1,48 +1,52 @@
 <rml>
 
     <head>
-        <title>Cheat Menu</title>
+        <title>L4D2 Cheat Menu</title>
         <link rel="stylesheet" type="text/css" href="menu.css" />
     </head>
 
     <body>
-        <div id="menu-window">
-            <!-- Заголовок (за него можно перетаскивать окно, если добавить handle) -->
-            <div id="header">
-                <span class="title">CLIENT // INTERNAL</span>
-                <span class="version">v1.0</span>
+        <div id="menu-overlay">
+            <!-- Left Sidebar: Categories -->
+            <div id="sidebar">
+                <div class="category active" id="cat-player">Player</div>
+                <div class="category" id="cat-weapons">Weapons</div>
+                <div class="category" id="cat-world">World</div>
             </div>
 
-            <!-- Контейнер с функциями -->
+            <!-- Main Content Area -->
             <div id="content">
-                <div class="section-title">Combat</div>
+                <h1>Player Modifiers</h1>
 
-                <label class="checkbox-row">
-                    <input type="checkbox" id="chk_aimbot" checked="checked" />
-                    <span class="custom-box"></span>
-                    <span class="label-text">Aimbot</span>
-                </label>
+                <div class="control-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="godmode" />
+                        <span class="checkmark"></span>
+                        God Mode
+                    </label>
+                </div>
 
-                <label class="checkbox-row">
-                    <input type="checkbox" id="chk_trigger" />
-                    <span class="custom-box"></span>
-                    <span class="label-text">Triggerbot</span>
-                </label>
+                <div class="control-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="infinite_ammo" />
+                        <span class="checkmark"></span>
+                        Infinite Ammo
+                    </label>
+                </div>
 
-                <div class="divider"></div>
-                <div class="section-title">Visuals</div>
+                <!-- Example Popup Trigger -->
+                <button id="btn-show-popup">Show Confirmation</button>
+            </div>
 
-                <label class="checkbox-row">
-                    <input type="checkbox" id="chk_esp" checked="checked" />
-                    <span class="custom-box"></span>
-                    <span class="label-text">Box ESP</span>
-                </label>
-
-                <label class="checkbox-row">
-                    <input type="checkbox" id="chk_chams" />
-                    <span class="custom-box"></span>
-                    <span class="label-text">Player Chams</span>
-                </label>
+            <!-- Minimalist Popup (Hidden by default via RCSS) -->
+            <div id="popup-overlay">
+                <div id="popup-box">
+                    <p>Apply changes?</p>
+                    <div class="popup-buttons">
+                        <button id="popup-yes">Yes</button>
+                        <button id="popup-no">No</button>
+                    </div>
+                </div>
             </div>
         </div>
     </body>
