@@ -36,7 +36,7 @@ public:
     void* vmt;
     int commandNumber;      // +0x04
     int tickCount;          // +0x08
-    CVector viewAngles;     // +0x0C
+    CVector3D viewAngles;   // +0x0C
     float forwardMove;      // +0x18
     float sideMove;         // +0x1C
     float upMove;           // +0x20
