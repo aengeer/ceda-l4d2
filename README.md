@@ -5,8 +5,8 @@ while having a great module system inspired by aw 5.1.13 🌹🌹🌹
 # Note! There is no .sln or .vcxproj files because it uses different build system instead of visual studio one's (cmake + ninja)
 
 ### Current features:
-* **ESP** & **Bhop**
-* **Dual build system with cmake**
+**Bhop**
+**Menu**
 
 ### Third party:
 * **RmlUi** - menu
@@ -51,7 +51,7 @@ while having a great module system inspired by aw 5.1.13 🌹🌹🌹
 * **Debug**
 * **Release**
 
-*note: I recommend building with clang-cl because polyhook passes an msvc styled cmake args and you'll end up having "no such file or directory" or "unknown argument"*
+*note: I recommend building with clang-cl because polyhook passes an msvc styled compile args and you'll end up having "no such file or directory" or "unknown argument"*
 
 ### Code style:
 Don't think much of it. It'll get refactored soon anyway.
