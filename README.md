@@ -14,8 +14,36 @@ while having a great module system inspired by aw 5.1.13 🌹🌹🌹
 * **PolyHookV2** - hooking 
 
 ### How to launch debug mode:
-Although the project already have logging framework in it you should launch your 
-game via launch.json and choose type of launching (e.g. cppvsdbg)
+  via launch.json,
+  for example:
+  ```json
+  {
+    "configurations": [
+        {
+            "name": "Run l4d2 (Windowed)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "left4dead2.exe",
+            "args": [
+                "-game",
+                "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Left 4 Dead 2\\left4dead2",
+                "-insecure",
+                "-windowed",
+                "-nomaster",
+                "-w",
+                "1920",
+                "-h",
+                "1080",
+                "-novid",
+                "-multirun",
+                "+map",
+                "tumtara"
+            ],
+            "cwd": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Left 4 Dead 2",
+        }
+    ]
+}
+  ```
 
 ### How to build it:
 * 1)Ensure that you've installed cmake & ninja & clang/msvc
