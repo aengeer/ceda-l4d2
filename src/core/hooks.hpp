@@ -36,14 +36,17 @@ namespace hooks {
     inline std::unique_ptr<PLH::VFuncSwapHook> paintTraverseHk;
     inline std::unique_ptr<PLH::VFuncSwapHook> createMoveHk;
     inline std::unique_ptr<PLH::VFuncSwapHook> endSceneHk;
+    inline std::unique_ptr<PLH::VFuncSwapHook> lockCursorHk;
 
     inline uint64_t allocKeysValuesMemoryOg = 0;
     inline uint64_t paintTraverseOg = 0;
     inline uint64_t createMoveOg = 0;
     inline uint64_t endSceneOg = 0;
+    inline uint64_t lockCursorOg = 0;
 
     inline WNDPROC wndProcOg;
 
+    inline void __fastcall lockCursor(void* ecx, void* edx);
     inline void* __fastcall allocKeysValuesMemory(const int size);
     inline void* __fastcall paintTraverse(IVPanel* panel);
     inline bool __fastcall createMove(void* ecx, void* edx, float frameTime, CUserCmd* cmd);

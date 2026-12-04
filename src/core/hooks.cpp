@@ -5,11 +5,20 @@
 #include "interfaces.hpp"
 #include "hooks.hpp"
 
+#include "detours/lockcursor.hpp"
 #include "detours/createmove.hpp"
 #include "detours/endscene.hpp"
 #include "detours/wndproc.hpp"
 
 void hooks::setup() {
+    hooks::HOOK(hookMap,
+                59,
+                reinterpret_cast<uint64_t>(&hooks::lockCursor),
+                originalMap,
+                hooks::lockCursorHk,
+                reinterpret_cast<uint64_t>(interfaces::surface),
+                hooks::lockCursorOg);
+
     ui::gameWindow = FindWindowA("Valve001", nullptr);
     if (ui::gameWindow) {
         hooks::wndProcOg = reinterpret_cast<WNDPROC>(
