@@ -3,6 +3,7 @@
 #include "../../context.hpp"
 
 #include "../hooks.hpp"
+#include "../interfaces.hpp"
 
 #include "../../ui/ui.hpp"
 
